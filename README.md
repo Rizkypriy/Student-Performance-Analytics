@@ -10,7 +10,7 @@ An end-to-end data analytics and Business Intelligence (BI) project evaluating p
 
 ## 🔗 Project Links & Quick Access
 
-* 📊 **Interactive Tableau Public Dashboard:** [`View Live Dashboard on Tableau Public`]((https://public.tableau.com/views/StudentPerformanceAnalytics_17976894154230/Student-Performance-Analytics?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))
+* 📊 **Interactive Tableau Public Dashboard:** [View Live Dashboard on Tableau Public](https://public.tableau.com/views/StudentPerformanceAnalytics_17976894154230/Student-Performance-Analytics?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 * 📓 **Jupyter Notebook (Preprocessing & EDA):** [`Student_Performance_Analysis.ipynb`](./notebooks/Student_Performance_Analysis.ipynb)
 * 📄 **Full Executive Report (PDF):** [`Student_Performance_Analytics_Report.pdf`](./reports/Student_Performance_Analytics_Report.pdf)
 * 📂 **Raw Dataset:** [`Student_Performance.csv`](./data/Student_Performance.csv)
